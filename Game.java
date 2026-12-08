@@ -9,6 +9,10 @@ class Player{
     public void setPlayerName( String player_name){
         this.player_name = player_name;
     }
+
+    public String getPlayerName(){
+        return player_name;
+    }
 }
 
 class Job{
@@ -39,6 +43,23 @@ class Job{
     public void setJobSpeed( int speed){
         this.speed = speed;
     }
+
+    public String getJobName(){
+        return job_name;
+    }
+
+    public int getJobHealth(){
+        return health;
+    }
+
+    public int getJobDamage(){
+        return damage;
+
+    }
+
+    public int getJobSpeed(){
+        return speed;
+    }
 }
 
 class Enemy{
@@ -66,6 +87,22 @@ class Enemy{
     }
     public void setEnemySpeed( int enemy_speed){
         this.enemy_speed = enemy_speed;
+    }
+
+    public String getEnemy_name(){
+        return Enemy_name;
+    }
+
+    public int getEnemyHealth(){
+        return enemy_health;
+    }
+
+    public int getEnemyDamage(){
+        return enemy_damage;
+    }
+
+    public int getEnemySpeed(){
+        return enemy_speed;
     }
 }
 
@@ -114,5 +151,13 @@ public class Game {
             System.out.println("PLEASE PICK ONE: ");
             
         } while (choice < 1 || choice > 4);
+
+        System.out.println("These are your stats: "  );
+        System.out.println("Player Name: " + player.getPlayerName());
+        System.out.println("Job: " + job.getJobName());
+        System.out.println("Health: "+ job.getJobHealth());
+        System.out.println("Damage: " + job.getJobDamage());
+        System.out.println("Speed: " + job.getJobSpeed());
+        
     }
 }
