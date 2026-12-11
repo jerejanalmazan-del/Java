@@ -68,7 +68,7 @@ class Enemy{
     private int enemy_damage;
     private int enemy_speed;
 
-     public Enemy(){
+     public Enemy(String Enemy_name, int enemy_health, int enemy_damaage, int enemy_speed){
         this.Enemy_name = "";
         this.enemy_health = 0;
         this.enemy_damage = 0;
@@ -110,6 +110,7 @@ class Enemy{
     
 public class Game {
     public static void main(String[] args) {
+        
         Scanner sc = new Scanner(System.in);
         Player player = new Player();
         Job job = new Job();
@@ -158,6 +159,17 @@ public class Game {
         System.out.println("Health: "+ job.getJobHealth());
         System.out.println("Damage: " + job.getJobDamage());
         System.out.println("Speed: " + job.getJobSpeed());
-        
+        System.out.println();
+        System.out.println("Beginning your journey...  ");
+
+        System.out.println("You encounter a wild goblin ");
+
+        Enemy[] enemies = {
+        new Enemy("Slime", 50, 10, 5),
+        new Enemy(),
+        new Enemy(),
+        new Enemy(),
+        new Enemy()
+        };
     }
 }
